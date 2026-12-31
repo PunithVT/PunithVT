@@ -813,11 +813,13 @@ focus_areas:
 
 
 
+
+
 ### 📝 Recent Activity
 
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/b1d2ac22d4370a19077d65fa3136555d114c18eb)**: Merge pull request #36 from PunithVT/feat/progressive-lipsync
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/37cdfce884def277e543e894b63d482d6e0222b4)**: Merge remote-tracking branch 'origin/main' into feat/progressive-lipsync
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/3304eb60743116512c5248aea22797bde246c5a1)**: feat(backend): put lip-sync frames on the stream as they are generated (opt-in)
+- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/02393cdb58a28ed9a47af33db18b80aaca4bf292)**: Merge pull request #39 from PunithVT/fix/audit-2026-12
+- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/db1d46932530c4eee4e9bbec554f14c25c510703)**: fix: summaries of messages changed meanwhile, code fences opened mid-sentence, u
+- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/4a3c9a642bc070f29518acecc4944c85330df04d)**: fix: code fences in prose, following while scrolling up, and upgrade notes
 
 
 ### ⭐ Featured Projects
