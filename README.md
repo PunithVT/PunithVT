@@ -815,11 +815,13 @@ focus_areas:
 
 
 
+
+
 ### 📝 Recent Activity
 
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/02393cdb58a28ed9a47af33db18b80aaca4bf292)**: Merge pull request #39 from PunithVT/fix/audit-2026-12
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/db1d46932530c4eee4e9bbec554f14c25c510703)**: fix: summaries of messages changed meanwhile, code fences opened mid-sentence, u
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/4a3c9a642bc070f29518acecc4944c85330df04d)**: fix: code fences in prose, following while scrolling up, and upgrade notes
+- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/c72e5d89631f62ccf87ecf81ed5bf274c03d4d84)**: Merge pull request #41 from PunithVT/feat/flashhead-engine
+- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/146fb47765503533b7e80eb056b5bfbe61667d2c)**: feat: SoulX-FlashHead Lite as an optional avatar engine
+- **[bufferstop](https://github.com/PunithVT/bufferstop/commit/278634cfebceed3f1d394f1244f494f1b9f42033)**: Find a uv-managed Python in the sandbox tests, and document sharing it
 
 
 ### ⭐ Featured Projects
