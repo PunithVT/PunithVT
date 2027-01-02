@@ -817,16 +817,18 @@ focus_areas:
 
 
 
+
+
 ### 📝 Recent Activity
 
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/c72e5d89631f62ccf87ecf81ed5bf274c03d4d84)**: Merge pull request #41 from PunithVT/feat/flashhead-engine
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system/commit/146fb47765503533b7e80eb056b5bfbe61667d2c)**: feat: SoulX-FlashHead Lite as an optional avatar engine
-- **[bufferstop](https://github.com/PunithVT/bufferstop/commit/278634cfebceed3f1d394f1244f494f1b9f42033)**: Find a uv-managed Python in the sandbox tests, and document sharing it
+- **[bufferstop](https://github.com/PunithVT/bufferstop/commit/be0a63a9804a3132e1dadcbdc45083e63450f0ea)**: Stop two harmless answers from counting as attacks (#27)
+- **[bufferstop](https://github.com/PunithVT/bufferstop/commit/6721be58a910672ad8ffb5c0c5376bb7a8a13c9f)**: Cover Codex's own tools with the hook (#26)
+- **[bufferstop](https://github.com/PunithVT/bufferstop/commit/f90002b02a047b7b0d135777e5f504affef9aac6)**: Add a Windows download (#25)
 
 
 ### ⭐ Featured Projects
 
-- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system)** - 🎭 AI Avatar / digital human platform — upload a photo, clone... ⭐ 618
+- **[ai-avatar-system](https://github.com/PunithVT/ai-avatar-system)** - 🎭 AI Avatar / digital human platform — upload a photo, clone... ⭐ 621
 - **[100-Days-Of-DataScience](https://github.com/PunithVT/100-Days-Of-DataScience)** - I'm Punith V T, diving into a 100-day data science immersion... ⭐ 14
 - **[livekit_voice_agent](https://github.com/PunithVT/livekit_voice_agent)** - livekit_voice_agent... ⭐ 3
 
